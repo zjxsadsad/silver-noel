@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#041328">
+<meta name="description" content="一颗星掠过冰湖，点亮一整片冬夜。">
+<meta property="og:title" content="极光之夜 · Merry Christmas">
+<meta property="og:description" content="送你一棵雪与星光织成的圣诞树。">
+<meta property="og:image" content="https://zjxsadsad.github.io/silver-noel/cover.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='m16 0 3 12 11-7-8 10 10 2-11 2 6 9-9-6-2 10-3-10-10 6 7-10-10-1 11-3-9-10 11 7z' fill='%23ffdf98'/%3E%3C/svg%3E">
+<title>极光之夜 · Merry Christmas</title>
+<link rel="stylesheet" href="noel.css">
+</head>
+<body>
+<main class="stage">
+ <canvas id="film" role="img" aria-label="极光映照着雪山和松林，一束微光在湖面上织出银色圣诞树。拖动旋转，点夜空放烟花。"></canvas>
+ <h1 class="accessible" lang="en">Merry Christmas</h1>
+ <div class="player" role="group" aria-label="播放控制">
+  <button id="sound" type="button" aria-label="播放配乐" aria-pressed="false" title="播放配乐">
+   <svg viewBox="0 0 24 24"><path d="M6 17V6l13-3v11M6 9l13-3"/><ellipse cx="3.9" cy="17.9" rx="2.6" ry="2.1" transform="rotate(-20 4 18)"/><ellipse cx="16.8" cy="14.9" rx="2.6" ry="2.1" transform="rotate(-20 17 15)"/></svg>
+   <span>聆听</span>
+  </button>
+  <button id="pause" type="button" aria-label="暂停" title="暂停"><svg viewBox="0 0 24 24"><path id="stateIcon" d="M8 5v14M16 5v14"/></svg></button>
+  <button id="again" type="button" aria-label="从头重播" title="从头重播"><svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></svg></button>
+ </div>
+ <span id="message" class="accessible" aria-live="polite"></span>
+ <audio id="score" preload="auto" src="carol.m4a" playsinline></audio>
+</main>
+<script src="atmosphere.js"></script>
+<script src="shore.js"></script>
+<script src="celebrate.js"></script>
+<script src="pine.js"></script>
+<script src="crystal.js"></script>
+<script src="noel.js"></script>
+</body>
+</html>

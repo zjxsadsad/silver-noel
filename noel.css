@@ -1,0 +1,20 @@
+@font-face{font-family:Noel;src:url("script.ttf") format("truetype");font-display:swap}
+*{box-sizing:border-box}
+:root{color-scheme:dark}
+body{margin:0;overflow:hidden;background:#030c1b;color:#dcf3ff}
+.stage,#film{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+.stage{height:100dvh;isolation:isolate}
+#film{display:block;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;-webkit-tap-highlight-color:transparent}
+#film:active{cursor:grabbing}
+.player{display:flex;align-items:center;position:absolute;bottom:max(2.7vh,env(safe-area-inset-bottom));right:max(3.6vw,env(safe-area-inset-right));gap:4px}
+button{display:inline-flex;background:transparent;border:none;font:14px "Songti SC",serif;letter-spacing:.13em;gap:8px;color:#dbf3ff;justify-content:center;align-items:center;cursor:pointer;min-width:44px;min-height:44px;transition:color .2s,opacity .2s,background .2s;border-radius:33px;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+#sound{padding:0 12px}
+button:hover,button:focus-visible{color:#fff2e9;background:#b3e4ff18}
+button:focus-visible{outline:1px solid #bef0ff;outline-offset:1px}
+button[aria-pressed=true]{color:#aaf0db}
+svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}
+#sound svg{width:18px;height:18px}
+.accessible{position:absolute;overflow:hidden;width:1px;height:1px;margin:-1px;clip-path:inset(50%);white-space:nowrap}
+.render .player{display:none}
+@media(max-aspect-ratio:1/1){.player{left:50%;right:auto;transform:translateX(-50%);bottom:max(10px,env(safe-area-inset-bottom));white-space:nowrap;gap:11px}}
+@media(max-height:500px) and (orientation:landscape){.player{bottom:max(2px,env(safe-area-inset-bottom));right:max(1vw,env(safe-area-inset-right));gap:0}button{font-size:12px}svg{width:18px;height:18px}}
